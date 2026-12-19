@@ -1,0 +1,752 @@
+/*
+  Gurami Keretchashvili, portfolio.
+
+  Concept: the page reads like a well log. The left column is a time track,
+  with years marked as depth ticks against one continuous rule. The hero opens
+  with an unwrapped borehole image (bedding, fracture sinusoids, breakouts and
+  pad gaps), the kind of data the research below works with.
+
+  One family (Archivo) in two widths: condensed for the name and headings,
+  normal width for reading.
+*/
+
+:root {
+  --paper: #ffffff;
+  --ink: #1c1f23;
+  --text: #383c42;
+  --slate: #626973;
+  --rule: #e2e5e9;
+  --tick: #a9b0b8;
+  --blue: #1d4e9e;
+  --ochre-wash: #f6e6bd;
+
+  --track: 12rem;
+  --gap: 3rem;
+  --measure: 42rem;
+  --pad: 1.5rem;
+  --core-inset: 1.25rem;
+
+  --sans: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--blue);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+::selection {
+  background: var(--ochre-wash);
+  color: var(--ink);
+}
+
+.skip {
+  position: absolute;
+  left: var(--pad);
+  top: -4rem;
+  z-index: 10;
+  padding: 0.5rem 0.75rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.skip:focus {
+  top: 0.75rem;
+}
+
+/* ---------- Frame and grid ---------- */
+
+.frame {
+  width: min(100% - 2 * var(--pad), var(--track) + var(--gap) + var(--measure));
+  margin-inline: auto;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: var(--track) minmax(0, 1fr);
+  column-gap: var(--gap);
+}
+
+/* The continuous time rule between the track and the content. */
+.log {
+  position: relative;
+}
+
+.log::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--track);
+  width: 1px;
+  background: var(--rule);
+}
+
+/* ---------- Masthead ---------- */
+
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+
+.masthead-row {
+  align-items: baseline;
+  padding-block: 0.9rem;
+}
+
+.wordmark {
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 680;
+  font-stretch: 75%;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+}
+
+.nav a {
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  min-height: min(46rem, calc(100svh - 3.5rem));
+}
+
+.core {
+  display: flex;
+  flex-direction: column;
+  padding-top: 2.5rem;
+}
+
+.core-head {
+  display: flex;
+  justify-content: space-between;
+  margin-right: var(--core-inset);
+  padding-bottom: 0.4rem;
+  color: var(--slate);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  font-stretch: 75%;
+  line-height: 1;
+}
+
+.core-img {
+  position: relative;
+  flex: 1;
+  min-height: 18rem;
+  margin-right: var(--core-inset);
+}
+
+.core-img svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Depth ticks hanging off the rule, minor every 1rem and major every 5rem. */
+.core-img::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(-1 * var(--core-inset));
+  width: 0.8rem;
+  background:
+    repeating-linear-gradient(to bottom, var(--tick) 0 1px, transparent 1px 5rem) right top / 0.8rem 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--rule) 0 1px, transparent 1px 1rem) right top / 0.4rem 100% no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .core-img svg {
+    clip-path: inset(0 0 100% 0);
+    animation: logging 1.8s cubic-bezier(0.3, 0.6, 0.2, 1) 0.15s forwards;
+  }
+}
+
+@keyframes logging {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: 4.5rem 5rem;
+}
+
+.name {
+  color: var(--ink);
+  font-size: clamp(3.25rem, 1.25rem + 7vw, 7.25rem);
+  font-weight: 760;
+  font-stretch: 66%;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+.name span {
+  display: block;
+}
+
+.lede {
+  max-width: 33rem;
+  margin-top: 1.75rem;
+  color: var(--text);
+  font-size: 1.3125rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin-top: 2rem;
+  font-weight: 560;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding-top: 5.5rem;
+  scroll-margin-top: 3.25rem;
+}
+
+.section-head {
+  padding-bottom: 2.25rem;
+}
+
+.section-title {
+  color: var(--ink);
+  font-size: 2.25rem;
+  font-weight: 720;
+  font-stretch: 72%;
+  line-height: 1.1;
+}
+
+.subhead {
+  padding-bottom: 1.25rem;
+  color: var(--slate);
+  font-size: 1rem;
+  font-weight: 640;
+}
+
+.subhead-row {
+  padding-top: 1.25rem;
+}
+
+/* Year label on the time track, with a tick touching the rule. */
+.when {
+  position: relative;
+  padding-right: 1.25rem;
+  color: var(--slate);
+  font-size: 0.9375rem;
+  font-weight: 620;
+  font-stretch: 80%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.75rem;
+  text-align: right;
+}
+
+.when::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0.875rem;
+  width: 0.75rem;
+  height: 1px;
+  background: var(--tick);
+}
+
+.when:empty::after {
+  display: none;
+}
+
+.when-now {
+  color: var(--ink);
+}
+
+.when-now::after {
+  width: 1rem;
+  background: var(--ink);
+}
+
+/* ---------- Entries (experience, education, honors) ---------- */
+
+.entry {
+  padding-bottom: 2.75rem;
+}
+
+.entry-title {
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 640;
+  line-height: 1.75rem;
+  text-wrap: balance;
+}
+
+.entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-top: 0.125rem;
+  color: var(--slate);
+  font-size: 0.9375rem;
+}
+
+.entry-org {
+  color: var(--text);
+  font-weight: 520;
+}
+
+.entry-note {
+  margin-top: 0.5rem;
+}
+
+.points {
+  margin-top: 0.75rem;
+}
+
+.points li {
+  position: relative;
+  padding-left: 1.25rem;
+  text-wrap: pretty;
+}
+
+.points li + li {
+  margin-top: 0.375rem;
+}
+
+.points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.5rem;
+  height: 1px;
+  background: var(--tick);
+}
+
+.entry-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 540;
+}
+
+/* Earlier roles, collapsed by default. */
+.earlier > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+
+.earlier > summary::-webkit-details-marker {
+  display: none;
+}
+
+.earlier-toggle {
+  color: var(--blue);
+  font-weight: 560;
+  line-height: 1.75rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.earlier > summary:hover .earlier-toggle {
+  text-decoration-thickness: 2px;
+}
+
+.earlier-summary-row {
+  padding-bottom: 2.75rem;
+}
+
+.earlier .label-open,
+.earlier[open] .label-closed {
+  display: none;
+}
+
+.earlier[open] .label-open {
+  display: inline;
+}
+
+/* ---------- About ---------- */
+
+.portrait {
+  margin-right: var(--core-inset);
+}
+
+.portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.prose p {
+  max-width: var(--measure);
+  text-wrap: pretty;
+}
+
+.prose p + p {
+  margin-top: 1em;
+}
+
+/* ---------- Honors ---------- */
+
+.honor.has-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8.5rem;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.honor-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* ---------- Research ---------- */
+
+.title-link {
+  color: var(--ink);
+  text-decoration-color: var(--tick);
+}
+
+.title-link:hover {
+  color: var(--blue);
+  text-decoration-color: currentColor;
+}
+
+.abstract {
+  max-width: var(--measure);
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  text-wrap: pretty;
+}
+
+/* ---------- Writing ---------- */
+
+.writing-intro {
+  max-width: 36rem;
+  padding-bottom: 2rem;
+  text-wrap: pretty;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+
+.shelf li + li {
+  margin-top: 1rem;
+}
+
+.shelf a {
+  color: var(--ink);
+  font-weight: 520;
+  line-height: 1.4;
+  text-decoration-color: var(--tick);
+}
+
+.shelf a:hover {
+  color: var(--blue);
+  text-decoration-color: currentColor;
+}
+
+.shelf time {
+  display: block;
+  margin-top: 0.125rem;
+  color: var(--slate);
+  font-size: 0.875rem;
+}
+
+.writing-more {
+  padding-top: 2rem;
+  font-weight: 560;
+}
+
+/* ---------- Skills ---------- */
+
+.skills {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 0.875rem 1.5rem;
+}
+
+.skills dt {
+  color: var(--ink);
+  font-weight: 620;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-lede {
+  max-width: 34rem;
+  text-wrap: pretty;
+}
+
+.email {
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-size: clamp(1.625rem, 1rem + 2.6vw, 2.5rem);
+  font-weight: 700;
+  font-stretch: 72%;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin-top: 1.5rem;
+  font-weight: 540;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  padding-block: 6rem 2.5rem;
+  color: var(--slate);
+  font-size: 0.875rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+/* ---------- Narrower screens ---------- */
+
+@media (max-width: 56rem) {
+  :root {
+    --track: 8rem;
+    --gap: 2rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --pad: 1.25rem;
+  }
+
+  body {
+    font-size: 1rem;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .log::before {
+    display: none;
+  }
+
+  .masthead {
+    position: static;
+  }
+
+  .masthead-row {
+    row-gap: 0.5rem;
+  }
+
+  .nav {
+    gap: 0.25rem 1rem;
+  }
+
+  .nav a {
+    font-size: 0.875rem;
+  }
+
+  .hero {
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+    column-gap: 1.25rem;
+    min-height: 0;
+  }
+
+  .core {
+    padding-top: 2rem;
+  }
+
+  .core-head {
+    display: none;
+  }
+
+  .core-img {
+    margin-right: 0;
+  }
+
+  .core-img::after {
+    display: none;
+  }
+
+  .intro {
+    padding-block: 2.5rem 3rem;
+  }
+
+  .lede {
+    font-size: 1.125rem;
+  }
+
+  .section {
+    padding-top: 4rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .when {
+    padding-right: 0;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .when::after {
+    display: none;
+  }
+
+  .when:empty {
+    display: none;
+  }
+
+  .entry-meta {
+    flex-direction: column;
+  }
+
+  .portrait {
+    max-width: 11rem;
+    margin: 0 0 1.75rem;
+  }
+
+  .honor.has-photo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .honor-photo {
+    max-width: 14rem;
+  }
+
+  .shelf {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .skills {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+  }
+
+  .skills dd + dt {
+    margin-top: 0.875rem;
+  }
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+  .masthead,
+  .core,
+  .skip {
+    display: none;
+  }
+
+  .log::before {
+    display: none;
+  }
+
+  .section {
+    padding-top: 2rem;
+  }
+
+  a {
+    color: inherit;
+  }
+}
