@@ -2,963 +2,509 @@
 <html lang="en">
 
 <head>
-	<title>Guram's website</title>
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Gurami Keretchashvili, Applied AI Engineer</title>
+	<meta name="description" content="Applied AI engineer at Mistral AI in Paris. Previously led a deep learning team at SLB. Research on machine learning for borehole data, and AI education in Georgia.">
+	<link rel="canonical" href="https://gurokeretcha.github.io/myportfolio/">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<meta name="theme-color" content="#2a3ce6">
 
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+	<meta property="og:type" content="profile">
+	<meta property="og:title" content="Gurami Keretchashvili, Applied AI Engineer">
+	<meta property="og:description" content="Applied AI engineer at Mistral AI in Paris. Previously led a deep learning team at SLB.">
+	<meta property="og:url" content="https://gurokeretcha.github.io/myportfolio/">
+	<meta property="og:image" content="https://gurokeretcha.github.io/myportfolio/images/portrait.jpg">
+	<meta name="twitter:card" content="summary">
 
-	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-	<link rel="stylesheet" href="css/animate.css">
+	<script>document.documentElement.classList.add('js')</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,400&display=swap">
+	<link rel="stylesheet" href="css/site.css">
+	<script src="js/site.js" defer></script>
 
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-
-	<link rel="stylesheet" href="css/aos.css">
-
-	<link rel="stylesheet" href="css/ionicons.min.css">
-
-	<link rel="stylesheet" href="css/flaticon.css">
-	<link rel="stylesheet" href="css/icomoon.css">
-	<link rel="stylesheet" href="css/style.css">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Gurami Keretchashvili",
+		"jobTitle": "Applied AI Engineer",
+		"worksFor": { "@type": "Organization", "name": "Mistral AI" },
+		"address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR" },
+		"alumniOf": [
+			{ "@type": "CollegeOrUniversity", "name": "Institut Polytechnique de Paris" },
+			{ "@type": "CollegeOrUniversity", "name": "San Diego State University" }
+		],
+		"url": "https://gurokeretcha.github.io/myportfolio/",
+		"image": "https://gurokeretcha.github.io/myportfolio/images/portrait.jpg",
+		"sameAs": [
+			"https://www.linkedin.com/in/gurami-keretchashvili/",
+			"https://medium.com/@gkeretchashvili"
+		]
+	}
+	</script>
 </head>
 
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+<body>
+	<a class="skip" href="#about">Skip to content</a>
 
+	<header class="hero" id="top">
+		<div class="wrap masthead">
+			<nav aria-label="Sections">
+				<a href="#about">About</a>
+				<a href="#work">Work</a>
+				<a href="#research">Research</a>
+				<a href="#honors">Honors</a>
+				<a href="#writing">Writing</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<p class="masthead-aside">
+				<a href="https://www.linkedin.com/in/gurami-keretchashvili/">LinkedIn</a>
+				<a href="https://drive.google.com/file/d/1FJjaGpGZOufs16S-6YnQzcSdbBgYY9mq/view?usp=sharing">Résumé</a>
+			</p>
+		</div>
 
-	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-		<div class="container">
-			<a class="navbar-brand" href="index.html"><span>G</span>urami</a>
-			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
-				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
-			</button>
+		<div class="wrap stage" id="stage">
+			<h1 class="sr-only">Gurami Keretchashvili, applied AI engineer at Mistral AI in Paris</h1>
+			<p class="gen" id="gen"><span class="prompt">Gurami Keretchashvili</span> <span class="out" id="out">turns Mistral AI’s models into working products for its customers.</span></p>
+			<div class="dist-slot">
+				<div class="dist" id="dist" role="group" aria-label="Words the model considered" hidden></div>
+			</div>
+		</div>
 
-			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
-					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-					<!-- <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li> -->
-					<!-- <li class="nav-item"><a href="#projects-section" class="nav-link"><span>Projects</span></a></li> -->
-					<li class="nav-item"><a href="#blog-section" class="nav-link"><span>Blogs</span></a></li>
-					<li class="nav-item"><a href="#publications-section" class="nav-link"><span>Publications</span></a></li>
-					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+		<div class="wrap console">
+			<div class="console-text">
+				<p class="note">A small language model, written by hand. Every sentence it can produce is true. <span class="js-only">Underlined words had alternatives. Pick one to rewrite the sentence.</span></p>
+				<a class="follow" id="follow" href="#work" hidden>See this on the timeline</a>
+			</div>
+			<div class="controls js-only">
+				<label class="temp" for="temp">
+					<span>Temperature</span>
+					<input type="range" id="temp" min="0.2" max="1.6" step="0.05" value="0.8">
+					<output id="temp-out" for="temp">0.80</output>
+				</label>
+				<button type="button" class="resample" id="resample">Resample</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main">
+
+		<section class="section" id="about" aria-labelledby="about-title">
+			<div class="wrap split">
+				<div class="head">
+					<h2 id="about-title">About</h2>
+					<figure class="portrait">
+						<img src="images/portrait.jpg" width="720" height="900" alt="Portrait of Gurami Keretchashvili" loading="lazy">
+					</figure>
+				</div>
+				<div class="prose">
+					<p class="lede">I’m an applied AI engineer at Mistral AI in Paris, where I build, deploy and integrate generative AI with customers. Before that I led a deep learning science team at SLB.</p>
+					<p>Over the past several years I’ve worked across machine learning, deep learning, computer vision, NLP, and AI systems. That work has turned into published research, patents, and ML solutions deployed in real-world operations.</p>
+					<p>Beyond building AI systems, I care about multiplying AI talent. I coach Georgia’s team for the International AI Olympiad, have taught AI to high school students through programs such as GeoLab’s Women in Tech, and share what I know through writing and mentoring.</p>
+					<p>My path started with physics competitions and full-ride scholarships at San Diego State University and École Polytechnique, and led me to AI engineering in industry.</p>
+					<p>I work mostly in Python (pandas, scikit-learn, NetworkX), TensorFlow, which I’m <a href="https://www.credential.net/4de40a32-4453-4a38-8824-6387779e61d1#gs.kf7gml">Google certified</a> in, and SQL. I’m also a certified Agile practitioner (PMI-ACP). I speak Georgian, English, and French.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="section work" id="work" aria-labelledby="work-title">
+			<div class="wrap split">
+				<div class="head">
+					<h2 id="work-title">Work</h2>
+				</div>
+				<div class="prose">
+					<p class="lede">Sixteen years, plotted like a training run.</p>
+					<p>The curve is a metaphor. Each spike is a move into something new, followed by the drop that comes with learning it. Drag across the chart to see what I was doing at any point, or pick a row to read the details.</p>
+				</div>
+			</div>
+
+			<div class="wrap run js-only">
+				<p class="run-readout" id="run-readout"></p>
+				<div class="run-chart" id="run"></div>
+				<p class="run-legend"><span class="key key-work">Work</span> <span class="key key-study">Study</span> <span class="key key-event">Paper or award</span></p>
+			</div>
+
+			<div class="wrap roles" id="roles">
+				<article class="role" id="role-mistral" data-start="2026-07" data-kind="work" data-label="Mistral AI">
+					<p class="role-when">Jul 2026 – present</p>
+					<div>
+						<h3>Applied AI Engineer</h3>
+						<p class="role-org">Mistral AI, Paris</p>
+						<ul>
+							<li>Build, deploy, and integrate generative AI solutions.</li>
+							<li>Work closely with customers and internal teams to turn advanced AI models into real-world applications.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-ioai" data-start="2025-03" data-kind="work" data-label="AI Olympiad coach">
+					<p class="role-when">Mar 2025 – present</p>
+					<div>
+						<h3>AI Olympiad Teacher and Technical Mentor</h3>
+						<p class="role-org">Georgian AI Association</p>
+						<ul>
+							<li>Teach a team of 20 students preparing for the International AI Olympiad (IOAI). The team won a bronze medal in its first international participation.</li>
+							<li>Mentor teams at three national hackathons on AI/ML solution development and project execution.</li>
+							<li>Lead a five-member student research club focused on large language models and knowledge graphs.</li>
+							<li>Help build Georgia’s AI community.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-geolab" data-start="2025-03" data-end="2025-08" data-kind="work" data-label="GeoLab lecturer">
+					<p class="role-when">Mar 2025 – Aug 2025</p>
+					<div>
+						<h3>AI Lecturer</h3>
+						<p class="role-org">GeoLab</p>
+						<ul>
+							<li>Designed and taught a 20-lecture introduction to AI for 30 high school students, covering the foundations of machine learning and its applications.</li>
+							<li>Led a six-lecture AI crash course for GeoLab’s Women in Tech program.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-slb" data-start="2023-01" data-end="2026-07" data-kind="work" data-label="SLB">
+					<p class="role-when">Jan 2023 – Jul 2026</p>
+					<div>
+						<h3>Artificial Intelligence Engineer</h3>
+						<p class="role-org">SLB, Clamart</p>
+						<ul>
+							<li>Technical lead of an 11-member deep learning science team working on AI research and production solutions.</li>
+							<li>Developed and commercialized AI projects that reduced costs and automated manual processes.</li>
+							<li>Published papers and contributed to patents.</li>
+							<li>Mentored master’s-level interns through research projects that led to published papers.</li>
+							<li>Gave 10+ global webinars to 300+ participants, presented at external conferences, and led 20+ internal tech talks.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-schlumberger" data-start="2022-03" data-end="2022-09" data-kind="work" data-label="Schlumberger research">
+					<p class="role-when">Mar 2022 – Sep 2022</p>
+					<div>
+						<h3>AI Researcher</h3>
+						<p class="role-org">Schlumberger, Clamart</p>
+						<ul>
+							<li>Built an ML-based sonic data classification system for my master’s thesis, reaching 95% accuracy on real field data.</li>
+							<li>Outperformed the existing deep learning approach by more than 15% with cascaded XGBoost models and custom feature engineering.</li>
+							<li>Made the model interpretable with SHAP and LIME so domain experts could follow its decisions.</li>
+							<li>The work was later commercialized and deployed in production at SLB.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-tds" data-start="2021-12" data-end="2023-06" data-kind="work" data-label="Towards Data Science">
+					<p class="role-when">Dec 2021 – Jun 2023</p>
+					<div>
+						<h3>Technical Writer, Machine Learning and AI</h3>
+						<p class="role-org">Towards Data Science</p>
+						<ul>
+							<li>Wrote nine technical articles on model deployment, interpretability, and state-of-the-art architectures such as SAM and DINOv2.</li>
+							<li>Published in Towards Data Science and Towards AI, reaching 1,200+ reads per month.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-msc" data-start="2020-09" data-end="2022-09" data-kind="study" data-label="MSc, IP Paris">
+					<p class="role-when">2020 – 2022</p>
+					<div>
+						<h3>MSc in Computer Science, Data and Artificial Intelligence</h3>
+						<p class="role-org">Institut Polytechnique de Paris</p>
+						<ul>
+							<li>GPA 14.5/20.</li>
+							<li>Thesis on borehole sonic data classification, graded 18/20.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-cellfie" data-start="2019-09" data-end="2022-01" data-kind="work" data-label="Cellfie Mobile">
+					<p class="role-when">Sep 2019 – Jan 2022</p>
+					<div>
+						<h3>Data Scientist</h3>
+						<p class="role-org">Cellfie Mobile, Tbilisi</p>
+						<ul>
+							<li>Founding data scientist, setting up the company’s ML-driven analytics in the Georgian telecom market.</li>
+							<li>Built a promotion recommender system that increased engagement through personalized offers.</li>
+							<li>Designed graph-based community detection models to find customer segments and network patterns.</li>
+							<li>Turned analytical findings into recommendations for business stakeholders.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-ta" data-start="2019-03" data-end="2020-02" data-kind="work" data-label="Teaching assistant">
+					<p class="role-when">Mar 2019 – Feb 2020</p>
+					<div>
+						<h3>Teaching Assistant, Embedded Systems Programming</h3>
+						<p class="role-org">San Diego State University</p>
+						<ul>
+							<li>Supported up to 50 undergraduates through embedded systems labs and assignments.</li>
+							<li>Helped students program and debug AVR/ARM microcontrollers in C.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-camp" data-start="2018-07" data-end="2018-08" data-kind="work" data-label="Camp team leader">
+					<p class="role-when">Jul 2018 – Aug 2018</p>
+					<div>
+						<h3>Team Leader</h3>
+						<p class="role-org">Youth Agency of Georgia</p>
+						<ul>
+							<li>Led a group of 25 students aged 15 to 22 at a summer educational camp.</li>
+							<li>Organized sports, team-building activities, and logic competitions.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-murtsku" data-start="2017-02" data-end="2017-03" data-kind="work" data-label="Problem writer">
+					<p class="role-when">Feb 2017 – Mar 2017</p>
+					<div>
+						<h3>Physics Problem Writer</h3>
+						<p class="role-org">Murtsku</p>
+						<ul>
+							<li>Wrote 100+ physics problems, from basic to advanced, for an educational platform serving Georgian high school students.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-teacher" data-start="2016-10" data-end="2018-06" data-kind="work" data-label="Physics teacher">
+					<p class="role-when">Oct 2016 – Jun 2018</p>
+					<div>
+						<h3>Physics Teacher</h3>
+						<p class="role-org">Auditoria #1, Tbilisi</p>
+						<ul>
+							<li>Prepared 80+ high school students in mathematics and physics for Georgia’s national university entrance exam, with a 100% pass rate.</li>
+							<li>All students were admitted to the universities they wanted.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-tutor" data-start="2016-10" data-end="2018-05" data-kind="work" data-label="Private tutor">
+					<p class="role-when">Oct 2016 – May 2018</p>
+					<div>
+						<h3>Private Tutor</h3>
+						<p class="role-org">Self-employed, Tbilisi</p>
+						<ul>
+							<li>Tutored 20 high school students one-on-one in mathematics and physics for the national entrance exam, with a 100% pass rate.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-bsc" data-start="2016-09" data-end="2020-06" data-kind="study" data-label="BSc, San Diego State">
+					<p class="role-when">2016 – 2020</p>
+					<div>
+						<h3>BSc in Computer Engineering</h3>
+						<p class="role-org">San Diego State University</p>
+						<ul>
+							<li>GPA 3.48/4, on the Dean’s List several times.</li>
+							<li>Full merit scholarship, awarded to the top 2.5% of more than 39,000 applicants.</li>
+						</ul>
+					</div>
+				</article>
+
+				<article class="role" id="role-school" data-start="2010-09" data-end="2016-06" data-kind="study" data-label="Vekua School No. 42">
+					<p class="role-when">2010 – 2016</p>
+					<div>
+						<h3>High school diploma</h3>
+						<p class="role-org">Tbilisi I. Vekua Physics-Mathematical School No. 42</p>
+						<ul>
+							<li>GPA 9.9/10.</li>
+							<li>Member of the group preparing for the national olympiad in physics and mathematics, and group leader for extracurricular activities.</li>
+							<li>Finalist in the national olympiad in mathematics and physics: one of 50 out of 50,000 participants.</li>
+						</ul>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="section" id="research" aria-labelledby="research-title">
+			<div class="wrap split">
+				<div class="head">
+					<h2 id="research-title">Research</h2>
+				</div>
+				<div>
+					<h3 class="subhead">Papers</h3>
+					<ol class="entries">
+						<li class="entry">
+							<p class="entry-year"></p>
+							<div>
+								<h4>Unsupervised Machine Learning Workflow for Identifying Micro-Resistivity Borehole Image Features</h4>
+							</div>
+						</li>
+						<li class="entry">
+							<p class="entry-year">2025</p>
+							<div>
+								<h4><a href="https://onepetro.org/SPWLAALS/proceedings-abstract/SPWLA25/SPWLA25/678965">Revolutionizing Well Integrity: Temporal Deep Learning for Precise and Continuous Axial Groove Detection</a></h4>
+								<p class="entry-meta">SPWLA Annual Logging Symposium</p>
+								<p class="entry-text">Proposes TAUNet, a spatio-temporal model that uses bidirectional convolutional LSTMs to detect corrosion defects in wellbore images by capturing spatial and temporal continuity. A temporal entropy loss and temporal bridging post-processing keep predictions consistent and continuous, and custom data augmentation improves generalization.</p>
+							</div>
+						</li>
+						<li class="entry">
+							<p class="entry-year">2023</p>
+							<div>
+								<h4><a href="https://onepetro.org/SPWLAALS/proceedings-abstract/SPWLA23/4-SPWLA23/D041S015R005/520451">Machine Learning-Enabled Joint Interpretation of Dipole Sonic and Borehole Image Data</a></h4>
+								<p class="entry-meta">SPWLA Annual Logging Symposium</p>
+								<p class="entry-text">A machine learning workflow that automatically identifies geomechanical and geological features, including breakouts, natural and drilling-induced fractures, stress effects, and intrinsic anisotropy, from borehole sonic and image data.</p>
+							</div>
+						</li>
+						<li class="entry">
+							<p class="entry-year">2022</p>
+							<div>
+								<h4><a href="https://telecom-paris.hal.science/hal-04462010/document">Combining Embeddings and Rules for Fact Prediction</a></h4>
+								<p class="entry-meta">AIB</p>
+								<p class="entry-text">A survey of neuro-symbolic approaches that combine rule mining and knowledge graph embeddings to predict missing facts in incomplete knowledge bases.</p>
+							</div>
+						</li>
+					</ol>
+
+					<h3 class="subhead">Patents</h3>
+					<ul class="entries">
+						<li class="entry">
+							<p class="entry-year"></p>
+							<div>
+								<h4>Automatic Sonic Data Classification and Uncertainty Control Using Visual Features</h4>
+							</div>
+						</li>
+						<li class="entry">
+							<p class="entry-year"></p>
+							<div>
+								<h4>Automatic Borehole Sonic Classification Method and Apparatus</h4>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="honors" aria-labelledby="honors-title">
+			<div class="wrap split">
+				<div class="head">
+					<h2 id="honors-title">Honors</h2>
+				</div>
+				<ul class="entries">
+					<li class="entry">
+						<p class="entry-year">2023</p>
+						<div>
+							<h4>Third place, Data Challenge (NLP)</h4>
+							<p class="entry-meta">Bank of Georgia</p>
+							<p class="entry-text">Team Synapse NLP, out of 100+ teams. Built a sentiment classifier with state-of-the-art deep learning models. <a href="https://fintech.ge/%E1%83%A0%E1%83%9D%E1%83%92%E1%83%9D%E1%83%A0-%E1%83%93%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%93%E1%83%90-data-challenge-%E1%83%A1-%E1%83%9B%E1%83%94%E1%83%9D%E1%83%A0%E1%83%94-%E1%83%A1/">Coverage on fintech.ge</a></p>
+						</div>
+					</li>
+					<li class="entry">
+						<p class="entry-year">2022</p>
+						<div>
+							<h4>Second place, Data Challenge (recommender systems)</h4>
+							<p class="entry-meta">Bank of Georgia</p>
+							<p class="entry-text">Team Synapse, out of 120 teams. Built a deep learning recommender system. <a href="https://bm.ge/ka/article/saqartvelos-bankis-data-challenge-is-pirveli-seriis-gamarjvebulebicnobilia/112640">Coverage on bm.ge</a></p>
+						</div>
+					</li>
+					<li class="entry has-photo">
+						<p class="entry-year">2019</p>
+						<div>
+							<h4>First place, insurance category, TBC Datathon</h4>
+							<p class="entry-meta">TBC Bank</p>
+							<p class="entry-text">Team Unofficial Intelligence. Built a churn prediction model. <a href="https://www.helloblog.ge/story/Datathon-2019">Story on helloblog.ge</a></p>
+						</div>
+						<a class="entry-photo" href="images/Datathon.jpg"><img src="images/awards/tbc-datathon-2019.jpg" width="640" height="480" alt="The Unofficial Intelligence team at the TBC Datathon, 2019" loading="lazy"></a>
+					</li>
+					<li class="entry has-photo">
+						<p class="entry-year">2019</p>
+						<div>
+							<h4>First place, Aging Independently category, Big Data Hackathon</h4>
+							<p class="entry-meta">San Diego</p>
+							<p class="entry-text">Team FAME. Predicted daily activities from time-of-day data. <a href="https://bigdataforsandiego.github.io/download/SDSUBigDataHackathon2019-finalreport.pdf">Final report (PDF)</a></p>
+						</div>
+						<a class="entry-photo" href="images/big%20data%20hackathon.jpg"><img src="images/awards/sd-hackathon-2019.jpg" width="640" height="480" alt="Team FAME at the San Diego Big Data Hackathon, 2019" loading="lazy"></a>
+					</li>
+					<li class="entry">
+						<p class="entry-year">2016</p>
+						<div>
+							<h4>Full merit scholarship for a bachelor’s degree</h4>
+							<p class="entry-meta">San Diego State University</p>
+							<p class="entry-text">Top 2.5% of more than 39,000 applicants.</p>
+						</div>
+					</li>
+					<li class="entry has-photo">
+						<p class="entry-year">2016</p>
+						<div>
+							<h4>Bronze medal, Logic and Math Competition</h4>
+							<p class="entry-meta">Caucasus University</p>
+							<p class="entry-text">Out of 100+ teams. Awarded a 2,000 GEL scholarship. <a href="https://cu.edu.ge/ka/schoolss/cst/cst-new-s/2016-04-04-14-07-53-3703">Announcement on cu.edu.ge</a></p>
+						</div>
+						<a class="entry-photo" href="images/kavkasia2.jpg"><img src="images/awards/caucasus-logic-2016.jpg" width="640" height="426" alt="Award ceremony at the Caucasus University logic competition, 2016" loading="lazy"></a>
+					</li>
+					<li class="entry">
+						<p class="entry-year">2016</p>
+						<div>
+							<h4>Finalist, Georgian National Olympiad in Mathematics and Physics</h4>
+							<p class="entry-meta">National Olympiad of Georgia</p>
+							<p class="entry-text">One of 50 finalists out of 50,000 participants.</p>
+						</div>
+					</li>
 				</ul>
 			</div>
-		</div>
-	</nav>
-	<section class="hero-wrap js-fullheight">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row no-gutters slider-text js-fullheight justify-content-center align-items-center">
-				<div class="col-lg-8 col-md-6 ftco-animate d-flex align-items-center">
-					<div class="text text-center">
-						<span class="subheading">Hey! I am</span>
-						<h1>Gurami Keretchashvili</h1>
-						<h2>I'm a
-							<span class="txt-rotate" data-period="2000"
-								data-rotate='["AI Engineer","Deep Learning Science Team Lead"]'></span>
-						</h2>
-					</div>
+		</section>
+
+		<section class="section" id="writing" aria-labelledby="writing-title">
+			<div class="wrap split">
+				<div class="head">
+					<h2 id="writing-title">Writing</h2>
+				</div>
+				<div>
+					<p class="lede">Technical articles for Towards Data Science and Towards AI, and shorter pieces on books and work.</p>
+
+					<h3 class="subhead">Machine learning</h3>
+					<ul class="entries compact">
+						<li class="entry"><p class="entry-year"><time datetime="2023-07-22">Jul 2023</time></p><div><a href="https://pub.towardsai.net/how-to-track-and-visualize-machine-learning-experiments-using-mlflow-6de5a7994452">How to Track and Visualize Machine Learning Experiments using MLflow</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-06-26">Jun 2023</time></p><div><a href="https://medium.com/data-science/meta-ais-another-revolutionary-large-scale-model-dinov2-for-image-feature-extraction-1114b287eadd">Meta AI’s DINOv2: A Breakthrough in Self-Supervised Learning</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-05-10">May 2023</time></p><div><a href="https://medium.com/@gkeretchashvili/10x-speed-up-in-data-preprocessing-for-pandas-users-8bf45ebe6b14">10x Speed Up In Data Preprocessing Using ONNX Runtime</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-04-24">Apr 2023</time></p><div><a href="https://medium.com/data-science/meta-ai-introduces-revolutionary-image-segmentation-model-trained-on-1-billion-masks-8f13c86a13a2">Meta AI Introduces Revolutionary Image Segmentation Model Trained on 1 Billion Masks</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-04-24">Apr 2023</time></p><div><a href="https://medium.com/data-science/how-to-convince-your-boss-to-trust-your-ml-dl-models-671f707246a8">How to Convince Your Boss to Trust Your ML/DL Models</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-04-03">Apr 2023</time></p><div><a href="https://medium.com/data-science/how-to-deploy-machine-learning-models-end-to-end-dog-breed-identification-project-5689457d8973">How to Deploy Machine Learning Models? End-to-End Dog Breed Identification Project</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-04-03">Apr 2023</time></p><div><a href="https://medium.com/data-science/how-to-improve-any-ml-dl-performance-by-10-easily-90dbbd01a4b3">How to Improve Any ML/DL Performance by 10% Easily</a></div></li>
+					</ul>
+
+					<h3 class="subhead">Books and work</h3>
+					<ul class="entries compact">
+						<li class="entry"><p class="entry-year"><time datetime="2023-11-29">Nov 2023</time></p><div><a href="https://medium.com/unlock-potential/what-i-learned-after-reading-atomic-habits-by-james-clear-ed63fc21a424">What I Learned After Reading Atomic Habits by James Clear</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-10-15">Oct 2023</time></p><div><a href="https://medium.com/unlock-potential/3-sentence-summary-of-the-book-think-and-grow-rich-by-napoleon-hill-9456f66c9a08">Three-Sentence Summary of Think and Grow Rich by Napoleon Hill</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-09-10">Sep 2023</time></p><div><a href="https://medium.com/unlock-potential/how-to-avoid-boring-and-ineffective-meetings-at-work-7814b1034a42">How to Avoid Boring Meetings: A Guide to Productive Gatherings</a></div></li>
+						<li class="entry"><p class="entry-year"><time datetime="2023-08-05">Aug 2023</time></p><div><a href="https://medium.com/unlock-potential/how-i-became-10x-productive-in-life-c-o-d-e-methodology-2bc87bb759d0">C.O.D.E. Methodology: A Framework for Success</a></div></li>
+					</ul>
+					<p class="more"><a href="https://medium.com/@gkeretchashvili">All articles on Medium</a></p>
 				</div>
 			</div>
-		</div>
-		</div>
-		<!-- <div class="mouse">
-				<a href="#" class="mouse-icon">
-					<div class="mouse-wheel"><span class="ion-ios-arrow-round-down"></span></div>
-				</a>
-			</div> -->
-	</section>
+		</section>
+	</main>
 
-	<section class="ftco-about img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row d-flex no-gutters">
-				<div class="col-md-6 col-lg-6 d-flex">
-					<div class="img-about img d-flex align-items-stretch">
-						<div class="overlay"></div>
-						<div class="img d-flex align-self-stretch align-items-center"
-							style="background-image:url(images/profile_pic.jpg);">
-						</div>
-					</div>
+	<footer class="contact" id="contact" aria-labelledby="contact-title">
+		<div class="wrap">
+			<h2 id="contact-title">Your turn.</h2>
+			<p class="contact-lede">Always happy to connect with people working on interesting AI problems, building impactful products, or developing the next generation of AI talent.</p>
+
+			<form class="compose" id="compose" action="mailto:g.keretchashvili@gmail.com" method="get">
+				<label class="sr-only" for="compose-body">Your message</label>
+				<textarea id="compose-body" name="body" rows="3" placeholder="Hi Gurami, …"></textarea>
+				<input type="hidden" name="subject" value="Hello from your website">
+				<div class="compose-row">
+					<button type="submit">Open in your email app</button>
+					<p>or write to <a href="mailto:g.keretchashvili@gmail.com">g.keretchashvili@gmail.com</a></p>
 				</div>
-				<div class="col-md-6 col-lg-6 pl-md-5 py-5">
-					<div class="row justify-content-start pb-3">
-						<div class="col-md-12 heading-section ftco-animate">
-							<h1 class="big">About</h1>
-							<h2 class="mb-4">About Me</h2>
-							<p>I’m an AI Engineer with over six years of experience working in computer vision, natural language processing, and signal processing. I have a Master’s degree in Artificial Intelligence from Institut Polytechnique de Paris, one of the top universities in the world.
+			</form>
 
-As a certified PMI-Agile Practitioner (PMI-ACP), I focus on working smarter and leading teams effectively to deliver high-quality results. I enjoy using AI to solve real-world problems and always look for ways to learn more about new technologies. I also like sharing what I know and helping others grow in the field.
-							</p>
-							<ul class="about-info mt-4 px-md-0 px-2">
-								<li class="d-flex"><span>Name:</span> <span>Gurami Keretchashvili</span></li>
-								<li class="d-flex"><span>Date of birth:</span> <span>April 11, 1998</span></li>
-								<li class="d-flex"><span>Address:</span> <span>Paris, France</span></li>
-								<!-- <li class="d-flex"><span>Zip code:</span> <span>1000</span></li> -->
-								<li class="d-flex"><span>Email:</span> <span>g.keretchashvili@gmail.com</span></li>
-								<li class="d-flex"><span>Phone: </span> <span>+33(0)7 66 11 25 43</span></li>
-							</ul>
-						</div>
-					</div>
-					<div class="counter-wrap ftco-animate d-flex mt-md-3">
-						<div class="text">
-							<p class="mb-4">
-								<span class="number" data-number="8">0</span>
-								<span>Project complete</span>
-							</p>
-							<p><a target='blank'
-									href="https://drive.google.com/file/d/1FJjaGpGZOufs16S-6YnQzcSdbBgYY9mq/view?usp=sharing"
-									class="btn btn-primary py-3 px-3">Download My Resume</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+			<p class="contact-links">
+				<a href="https://www.linkedin.com/in/gurami-keretchashvili/">LinkedIn</a>
+				<a href="https://medium.com/@gkeretchashvili">Medium</a>
+				<a href="https://drive.google.com/file/d/1FJjaGpGZOufs16S-6YnQzcSdbBgYY9mq/view?usp=sharing">Résumé</a>
+				<a href="tel:+33766112543">+33 7 66 11 25 43</a>
+			</p>
 
-	<!-- <section class="ftco-section ftco-partner">
-    	<div class="container">
-    		<div class="row">
-    			<div class="col-sm ftco-animate">
-    				<a href="#" class="partner"><img src="images/partner-1.png" class="img-fluid" alt="Colorlib Template"></a>
-    			</div>
-    			<div class="col-sm ftco-animate">
-    				<a href="#" class="partner"><img src="images/partner-2.png" class="img-fluid" alt="Colorlib Template"></a>
-    			</div>
-    			<div class="col-sm ftco-animate">
-    				<a href="#" class="partner"><img src="images/partner-3.png" class="img-fluid" alt="Colorlib Template"></a>
-    			</div>
-    			<div class="col-sm ftco-animate">
-    				<a href="#" class="partner"><img src="images/partner-4.png" class="img-fluid" alt="Colorlib Template"></a>
-    			</div>
-    			<div class="col-sm ftco-animate">
-    				<a href="#" class="partner"><img src="images/partner-5.png" class="img-fluid" alt="Colorlib Template"></a>
-    			</div>
-    		</div>
-    	</div>
-    </section> -->
-
-	<section class="ftco-section ftco-no-pb goto-here" id="resume-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-3">
-					<nav id="navi">
-						<ul>
-							<li><a href="#page-1">Education</a></li>
-							<li><a href="#page-2">Experience</a></li>
-							<li><a href="#page-3">Skills</a></li>
-							<li><a href="#page-4">Awards</a></li>
-						</ul>
-					</nav>
-				</div>
-				<div class="col-md-9">
-					<div id="page-1" class="page one">
-						<h2 class="heading">Education</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2020 - 2022</span>
-								<h2>Master of Science in Artificial Intelligence</h2>
-								<span class="position">Institut Polytechnique de Paris</span>
-								<p> - GPA: 14.5/20 (Grade: A)</p>
-								<p> - Master Thesis: Borehole Sonic Data Classification.</p>
-								<p> - One of the top 50 universities in the world.</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2016-2020</span>
-								<h2>Bachelor of Science in Computer Engineering</h2>
-								<span class="position">San Diego State University</span>
-								<p>
-									- GPA: 3.48/4
-									<br>- member of dean's list several times
-								</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2010-2016</span>
-								<h2>High School Diploma</h2>
-								<span class="position">Tbilisi I. Vekua Physics-Mathematical School 42</span>
-								<p>
-									- GPA: 9.9/10
-									<br>- a member of the group preparing for the National Olympiad in Physics and
-									Mathematics
-									<br>- a group leader, responsible for extra curriculum activities.
-								</p>
-							</div>
-						</div>
-					
-					</div>
-
-					<div id="page-2" class="page two">
-						<h2 class="heading">Experience</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Jan 2023 - Present</span>
-								<h2>AI Engineer</h2>
-								<span class="position">SLB</span>
-								<p>
-									- Leading a deep learning science team<br>
-									- Designing and building deep learning models for computer vision, NLP, and time series tasks<br>
-									- Working with stakeholders to plan projects, understand needs, and lead the work<br>
-									- Mentoring interns and helping them grow their skills<br>
-									- Giving talks and presentations at webinars<br>
-									- Exploring new AI tools and ideas to improve our work<br>
-									- Writing research papers and working on patents.<br>
-									- Created predictive models and data visualizations.<br>
-									- Developed and advised data-driven solutions.
-								</p>
-							</div>
-						</div>
-
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Mar 2022 - Sept 2022</span>
-								<h2>AI Researcher intern</h2>
-								<span class="position">Veon</span>
-								<p>- Master Thesis: Borehole Sonic Data Classification using ML 
-								</p>
-							</div>
-						</div>						
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Sep 2019 - Jan 2022</span>
-								<h2>Data Scientist</h2>
-								<span class="position">Veon</span>
-								<p>
-									&bull; Created predictive models and data visualizations<br>
-									&bull; Consulted on effective data-driven solutions
-								</p>
-							</div>
-						</div>
-
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Jan 2019 - Feb 2020</span>
-								<h2>Teaching Assistant in Embedded System Programming</h2>
-								<span class="position">San Diego State University</span>
-								<p>
-									&bull; Guided undergraduate students through laboratory experiments<br>
-									&bull; Programmed AVR/ARM microcontrollers using C language
-								</p>
-							</div>
-						</div>
-
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Jul 2018 - Aug 2018</span>
-								<h2>Team Leader</h2>
-								<span class="position">Youth Agency of Georgia</span>
-								<p>
-									&bull; Led up to 25 students aged 15 to 22 in a summer camp<br>
-									&bull; Organized summer camp activities
-								</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Oct 2016 - Jun 2018</span>
-								<h2>Mathematics & Physics Teacher</h2>
-								<span class="position">Auditoria #1</span>
-								<p>- Prepared up to 80 high school students in Mathematics and Physics for their final exam.
-									<br> - All my students passed their exams successfully
-								</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Feb 2017 - Mar 2017</span>
-								<h2>Physics Problem Writer</h2>
-								<span class="position">murtsku.com</span>
-								<p>- Helped high school students to prepare for national exams (NAEC) in math and physics</p>
-							</div>
-						</div>
-
-					</div>
-					<div id="page-3" class="page three">
-						<h2 class="heading">Skills</h2>
-						<div class="row">
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Machine Learning and Deep Learning Algorithms</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Python (Pandas, Matplotlib, Sklearn, NetworkX)</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Data Visualization</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Natural Language Processing (NLP)</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Tensorflow <a
-											href="https://www.credential.net/4de40a32-4453-4a38-8824-6387779e61d1#gs.kf7gml">(Google
-											Certified)</a> </h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- SQL, Database Management Systems</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Graph Mining</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Image Processing</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- Project Management - PMI Agile Certified Practitioner (PMI-ACP)</h3>
-								</div>
-							</div>
-							<div class="col-md-6 animate-box">
-								<div class="progress-wrap ftco-animate">
-									<h3>- IT Project Management</h3>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div id="page-4" class="page four">
-						<h2 class="heading">Awards</h2>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Feb 2023</span>
-								<h2>Winner of Data Challenge (Georgian Kaggle) - NLP (Team: Synapse NLP)</h2>
-								<span class="position">Bank of Georgia</span>
-								<p>
-									• 3nd place out of more than 100 teams. 
-									<br>• Created sentiment analysis classifier using SOTA deep learning algorithms.
-									<br> <a href="https://fintech.ge/%E1%83%A0%E1%83%9D%E1%83%92%E1%83%9D%E1%83%A0-%E1%83%93%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%93%E1%83%90-data-challenge-%E1%83%A1-%E1%83%9B%E1%83%94%E1%83%9D%E1%83%A0%E1%83%94-%E1%83%A1/">Article</a>
-								</p>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">May 2022</span>
-								<h2>Winner of Data Challenge (Georgian Kaggle) - Recommender System (Team: Synapse)</h2>
-								<span class="position">Bank of Georgia</span>
-								<p>
-									• 2nd place out of 120 teams  
-									<br>• Created recommender system algorithm using SOTA deep learning algorithms.
-									<br> <a href="https://bm.ge/ka/article/saqartvelos-bankis-data-challenge-is-pirveli-seriis-gamarjvebulebicnobilia/112640">Article</a>
-								</p>
-							</div>
-						</div>
-
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Dec 2019</span>
-								<h2>Winner of Datathon Competition (TEAM: Unofficial Intelligence)</h2>
-								<span class="position">TBC bank</span>
-								<p>
-									• Winner in insurance business category.
-									<br>• Created a churn prediction model.
-									<br> <a href="https://www.helloblog.ge/story/Datathon-2019">Article</a>
-								</p>
-								<img src="images/Datathon.jpg" alt="Datathod" width="500" height="400">
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Mar 2019</span>
-								<h2>Winner of Big Data Hackathon in San Diego (TEAM: FAME)</h2>
-								<span class="position">Big Data Hackathon(San Diego) </span>
-								<p>
-									• Winner of Aging Independently category.
-									<br>• Predicting their activities based on specific time.
-									<br> <a href="https://bigdataforsandiego.github.io/download/SDSUBigDataHackathon2019-finalreport.pdf">Article</a>
-								</p>
-								<img src="images/big data hackathon.jpg" alt="big data hackathon" width="500"
-									height="400">
-
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">May 2016</span>
-								<h2>Winner of Logic Game competition</h2>
-								<span class="position">caucasus university</span>
-								<p>
-									• Competition in Mathematical Logical problems
-									• <br>2000Lari scholarship
-									<br> <a href="https://cu.edu.ge/ka/schoolss/cst/cst-new-s/2016-04-04-14-07-53-3703">Article</a>
-
-								</p>
-								<img src="images/kavkasia2.jpg" alt="Logic Game competition" width="600"
-								height="400">
-								
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">Apr 2016</span>
-								<h2>Finalist of Annual Georgian Olympiad in Mathematics and physics</h2>
-								<span class="position">georgia's national olympiad</span>
-								<p>• One of the 50 finalist in Georgia</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<section class="ftco-section" id="blog-section">
-    <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-            <div class="col-md-7 heading-section text-center ftco-animate">
-                <h1 class="big big-2">Blog</h1>
-                <h2 class="mb-4">My Blogs</h2>
-                <p>Sharing knowledge and experiences in AI, Technology, and Personal Development
-                    <br><a href="https://medium.com/@gkeretchashvili">Follow me on Medium</a>
-                </p>
-            </div>
-        </div>
-
-        <div class="row">
-            <!-- Section Titles Row -->
-            <div class="col-md-6">
-                <h3 class="category-heading text-left mb-4">AI & Machine Learning</h3>
-            </div>
-            <div class="col-md-6">
-                <h3 class="category-heading text-left mb-4">Personal Development & Productivity</h3>
-            </div>
-        </div>
-
-        <div class="row d-flex">
-            <!-- AI & Machine Learning Column -->
-            <div class="col-md-6">
-                <!-- Add new ML/AI blog entries -->
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://pub.towardsai.net/how-to-track-and-visualize-machine-learning-experiments-using-mlflow-6de5a7994452">How to Track and Visualize Machine Learning Experiments using MLflow</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">July 22, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/data-science/meta-ais-another-revolutionary-large-scale-model-dinov2-for-image-feature-extraction-1114b287eadd">Meta AI's DINOv2: A Breakthrough in Self-Supervised Learning</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">June 26, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/@gkeretchashvili/10x-speed-up-in-data-preprocessing-for-pandas-users-8bf45ebe6b14">10x Speed Up In Data Preprocessing Using ONNX Runtime</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">May 10, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/data-science/meta-ai-introduces-revolutionary-image-segmentation-model-trained-on-1-billion-masks-8f13c86a13a2">Meta AI Introduces Revolutionary Image Segmentation Model Trained on 1 Billion Masks</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">April 24, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-			                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/data-science/how-to-convince-your-boss-to-trust-your-ml-dl-models-671f707246a8">How to Convince Your Boss to Trust Your ML/DL Models</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">April 24, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/data-science/how-to-deploy-machine-learning-models-end-to-end-dog-breed-identification-project-5689457d8973">How to Deploy Machine Learning models? End-to-End Dog Breed Identification Project!</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">April 3, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-             <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/data-science/how-to-improve-any-ml-dl-performance-by-10-easily-90dbbd01a4b3">How to Improve Any ML/DL Performance by 10% Easily</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">April 3, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-               
-            </div>
-
-            <!-- Personal Development Column -->
-            <div class="col-md-6">
-                <!-- Add new Personal Development blog entries -->
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/unlock-potential/what-i-learned-after-reading-atomic-habits-by-james-clear-ed63fc21a424">What I learned after reading Atomic Habits by James Clear</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">November 29, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/unlock-potential/3-sentence-summary-of-the-book-think-and-grow-rich-by-napoleon-hill-9456f66c9a08">3 sentence summary of the book — Think and Grow Rich By Napoleon Hill</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">October 15, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/unlock-potential/how-to-avoid-boring-and-ineffective-meetings-at-work-7814b1034a42">How to Avoid Boring Meetings: A Guide to Productive Gatherings</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">September 10, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-12 d-flex ftco-animate">
-                    <div class="blog-entry justify-content-end">
-                        <div class="text mt-3 float-right d-block">
-                            <h3 class="heading">
-                                <a href="https://medium.com/unlock-potential/how-i-became-10x-productive-in-life-c-o-d-e-methodology-2bc87bb759d0">C.O.D.E Methodology: A Framework for Success</a>
-                            </h3>
-                            <div class="d-flex align-items-center mb-3 meta">
-                                <p class="mb-0">
-                                    <span class="mr-2">August 5, 2023</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-	<!-- Publications Section -->
-	<section class="ftco-section" id="publications-section">
-    <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-            <div class="col-md-7 heading-section text-center ftco-animate">
-                <h1 class="big big-2">Publications</h1>
-                <h2 class="mb-4">My Publications</h2>
-                <p>Research papers and academic contributions in AI and Machine Learning</p>
-            </div>
-        </div>
-        <div class="row d-flex">
-            <div class="col-md-12 d-flex ftco-animate">
-                <div class="blog-entry justify-content-end">
-                    <div class="text mt-3 float-right d-block">
-                        <h3 class="heading">
-                            <a href="https://onepetro.org/SPWLAALS/proceedings-abstract/SPWLA25/SPWLA25/678965">Revolutionizing Well Integrity: Temporal Deep Learning for Precise and Continuous Axial Groove Detection</a>
-                        </h3>
-                        <div class="d-flex align-items-center mb-3 meta">
-                            <p class="mb-0">
-                                <span class="mr-2">May 17, 2025</span>
-                                <span>SPWLA</span>
-                            </p>
-                        </div>
-                        <p>This paper proposes TAUNet, a spatio-temporal model using bidirectional convolutional LSTMs to detect corrosion defects in wellbore images by capturing spatial and temporal continuity. It introduces temporal entropy loss and temporal bridging postprocessing to ensure consistent, continuous predictions. Custom data augmentation further improves generalization. The framework significantly boosts segmentation accuracy and could benefit other fields needing temporal coherence.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-12 d-flex ftco-animate">
-                <div class="blog-entry justify-content-end">
-                    <div class="text mt-3 float-right d-block">
-                        <h3 class="heading">
-                            <a href="https://onepetro.org/SPWLAALS/proceedings-abstract/SPWLA23/4-SPWLA23/D041S015R005/520451">Machine Learning-Enabled Joint Interpretation of Dipole Sonic and Borehole Image Data</a>
-                        </h3>
-                        <div class="d-flex align-items-center mb-3 meta">
-                            <p class="mb-0">
-                                <span class="mr-2">Jun 10, 2023</span>
-                                <span>SPWLA</span>
-                            </p>
-                        </div>
-                        <p>The paper introduce machine learning workflow which can automatically identify many important geomechanical and geological features, such as breakouts, natural fractures, drilling fractures, stress effects and intrinsic anisotropic effects using borehole sonic and image data with the help of machine learning.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-12 d-flex ftco-animate">
-                <div class="blog-entry justify-content-end">
-                    <div class="text mt-3 float-right d-block">
-                        <h3 class="heading">
-                            <a href="https://telecom-paris.hal.science/hal-04462010/document">Combining Embeddings and Rules for Fact Prediction</a>
-                        </h3>
-                        <div class="d-flex align-items-center mb-3 meta">
-                            <p class="mb-0">
-                                <span class="mr-2">May 25, 2022</span>
-                                <span>AIB</span>
-                            </p>
-                        </div>
-                        <p>This paper proposes a survey of neuro-symbolic approaches that combine Rule Mining and Knowledge Graph Embeddings to predict missing facts in incomplete knowledge bases. Rule Mining discovers logical patterns, while Knowledge Graph Embeddings map entities to vector spaces. By integrating these methods, the paper aims to leverage their complementary strengths for more accurate fact prediction.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-	<section class="ftco-section ftco-hireme img" style="background-image: url(images/bg_1.jpg)">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>I'm <span>Available</span> for freelancing</h2>
-					<!-- <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p> -->
-					<p class="mb-0"><a href="#contact-section" class="btn btn-primary py-3 px-5">Contact Me</a></p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-3">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Contact</h1>
-					<h2 class="mb-4">Contact Me</h2>
-					<!-- <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p> -->
-				</div>
-			</div>
-
-			<div class="row d-flex contact-info mb-5">
-				<!-- adress -->
-				<!-- <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box text-center p-4 shadow">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<div>
-	          		<h3 class="mb-4">Address</h3>
-		            <p>Tbilisi, Georgia</p>
-		          </div>
-	          </div>
-          </div> -->
-				<div class="col-md-6 col-lg-4 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-phone2"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Contact Number</h3>
-							<p><a href="tel:+33766112543">+ 33(07) 66 11 25 43</a></p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-4 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-paper-plane"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">Email Address</h3>
-							<p><a href="mailto: g.keretchashvili@gmail.com">g.keretchashvili@gmail.com</a></p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-4 d-flex ftco-animate">
-					<div class="align-self-stretch box text-center p-4 shadow">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-linkedin"></span>
-						</div>
-						<div>
-							<h3 class="mb-4">LinkedIn</h3>
-							<p><a href="https://www.linkedin.com/in/gurami-keretchashvili/">My LinkedIn Profile</a></p>
-						</div>
-					</div>
-				</div>
-				<!-- website -->
-				<!-- <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box text-center p-4 shadow">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<div>
-	          		<h3 class="mb-4">Website</h3>
-		            <p><a href="#">yoursite.com</a></p>
-	            </div>
-	          </div>
-          </div> -->
-			</div>
-			<!-- contact form -->
-			<!-- <div class="row no-gutters block-9">
-          <div class="col-md-6 order-md-last d-flex">
-            <form action="#" class="bg-light p-4 p-md-5 contact-form" id="contact-form">
-              <div class="form-group">
-                <input type="text" class="form-control" name="name" placeholder="Your Name">
-              </div>
-              <div class="form-group">
-                <input type="text" class="form-control"name="email" placeholder="Your Email">
-              </div>
-              <div class="form-group">
-                <input type="text" class="form-control"name="subject" placeholder="Subject">
-              </div>
-              <div class="form-group">
-                <textarea name="" id="" cols="30" rows="7"name="message" class="form-control" placeholder="Message"></textarea>
-              </div>
-              <div class="form-group">
-                <input type="submit" value="Send Message" class="btn btn-primary py-3 px-5" submitButton>
-              </div>
-            </form>
-          
-          </div>
-
-          <div class="col-md-6 d-flex">
-          	<div class="img" style="background-image: url(images/about.jpg);"></div>
-          </div>
-        </div> -->
-		</div>
-	</section>
-
-
-	<footer class="ftco-footer ftco-section">
-		<div class="container">
-			<div class="row mb-5">
-				<div class="col-md">
-					<div class="ftco-footer-widget mb-4">
-						<h2 class="ftco-heading-2">About</h2>
-						<p>I am highly motivated AI engineer</p>
-						<ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
-							<!-- <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li> -->
-							<li class="ftco-animate"><a href="https://www.linkedin.com/in/guram-keretchashvili/"><span
-										class="icon-linkedin"></span></a></li>
-							<!-- <li class="ftco-animate"><a target='blank'
-									href="https://www.facebook.com/gurami.keretchashvili/"><span
-										class="icon"></span></a></li> -->
-							<!-- <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li> -->
-						</ul>
-					</div>
-				</div>
-				<div class="col-md">
-					<div class="ftco-footer-widget mb-4 ml-md-4">
-						<h2 class="ftco-heading-2">Links</h2>
-						<ul class="list-unstyled">
-							<li><a href="#home-section"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
-							<li><a href="#about-section"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
-							<li><a href="#resume-section"><span class="icon-long-arrow-right mr-2"></span>resume</a>
-							</li>
-							<!-- <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Projects</a> -->
-							</li>
-							<li><a href="#blog-section"><span class="icon-long-arrow-right mr-2"></span>Blogs</a>
-							</li>
-							<li><a href="#publications-section"><span class="icon-long-arrow-right mr-2"></span>Publications</a></li>
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Contact</a>
-							</li>
-
-						</ul>
-					</div>
-				</div>
-				<div class="col-md">
-					<div class="ftco-footer-widget mb-4">
-						<h2 class="ftco-heading-2">Services</h2>
-						<ul class="list-unstyled">
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Machine
-									learning models</a>
-							</li>
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Deep learning
-									models</a>
-							</li>
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Graph data
-									analysis</a></li>
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Data
-									Visualization</a></li>
-							<li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Statistical
-									analysis</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-				<div class="col-md">
-					<div class="ftco-footer-widget mb-4">
-						<h2 class="ftco-heading-2">Have a Questions?</h2>
-						<div class="block-23 mb-4">
-							<ul>
-								<!-- <li><span class="icon icon-map-marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li> -->
-								<li><a href="tel:+33766112543"><span class="icon icon-phone"></span><span
-											class="text">+33(0)7 66 11 25 43
-											24</span></a></li>
-								<li><a href="mailto: g.keretchashvili@gmail.com""><span class=" icon
-										icon-envelope"></span><span class="text">g.keretchashvili@gmail.com</span></a>
-								</li>
-
-							</ul>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-12 text-center">
-
-					<p>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-						Copyright &copy;
-						<script>document.write(new Date().getFullYear());</script> All rights reserved | Gurami
-						Keretchashvili</a>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-					</p>
-				</div>
+			<div class="colophon">
+				<p>Gurami Keretchashvili, Paris</p>
+				<p><a href="#top">Back to top</a></p>
 			</div>
 		</div>
 	</footer>
-
-
-
-	<!-- loader -->
-	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
-		</svg></div>
-
-
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-migrate-3.0.1.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.stellar.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/aos.js"></script>
-	<script src="js/jquery.animateNumber.min.js"></script>
-	<script src="js/scrollax.min.js"></script>
-
-	<script src="js/main.js"></script>
-
 </body>
 
 </html>
